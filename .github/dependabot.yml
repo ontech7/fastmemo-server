@@ -17,6 +17,10 @@ updates:
     target-branch: dev
     schedule:
       interval: weekly
+    # CodeQL's init and analyze must run the same version: one pull request moves both (alone, each fails CodeQL).
+    groups:
+      codeql-action:
+        patterns: ["github/codeql-action*"]
   - package-ecosystem: docker
     directory: /
     target-branch: dev
