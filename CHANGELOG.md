@@ -3,6 +3,15 @@
 All notable changes to this project. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 uses [Semantic Versioning](https://semver.org/).
 
+## [1.1.1] - 2026-12-04
+
+### Security
+
+- The image runs Node.js 24.22.3 (it was 24.22.1), a
+  [Node.js security release](https://github.com/nodejs/node/releases/tag/v24.22.3) with fixes to the HTTP parser, TLS and
+  HTTP/2, SQLite 3.54.1 and a newer undici. The server, its settings and its data don't change: updating only switches the
+  image.
+
 ## [1.1.0] - 2026-10-23
 
 ### Added
